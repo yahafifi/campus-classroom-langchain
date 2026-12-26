@@ -1,0 +1,8 @@
+DEMO UNIVERSITY - CS201 GRADING POLICY
+Fictional assessment rules for this teaching demonstration.
+
+The course total is 100 percent. Final examination: 50 percent. Midterm examination: 20 percent. Programming assignments: 20 percent. Laboratory participation and quizzes: 10 percent.
+
+To calculate a final numeric grade, multiply each category score (out of 100) by its weight and add: total = 0.50*final_exam + 0.20*midterm + 0.20*assignments + 0.10*lab.
+
+An assignment submitted within 24 hours after the deadline receives a 10-percent deduction from the assignment's earned score; submissions later than that require special approval.

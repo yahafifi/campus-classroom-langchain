@@ -1,0 +1,8 @@
+DEMO UNIVERSITY - CS201 ATTENDANCE POLICY
+This policy is fictional for classroom demonstration only.
+
+Attendance is recorded separately for lectures and laboratories. The first attendance warning is issued after two recorded absences. The second attendance warning is issued after four recorded absences.
+
+At six recorded absences, a case is referred for an attendance review. The review determines any consequences according to the institution's rules; this example does not automatically declare exam prohibition.
+
+To report an absence, the student should email the teaching assistant within two working days and include the relevant supporting documentation. The course staff determines whether an absence can be excused.

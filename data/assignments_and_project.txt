@@ -1,0 +1,8 @@
+DEMO UNIVERSITY - CS201 ASSIGNMENTS AND PROJECT
+Fictional dates and requirements for a teaching exercise.
+
+Assignment 1: Build a stack using a Python list; deadline is Friday of Week 3 at 11:59 PM. Assignment 2: Implement a singly linked list with insert, search, and delete; deadline is Friday of Week 5 at 11:59 PM.
+
+Mini-project: Build a console-based library inventory system using at least two data structures. Proposal is due in Week 7 and final delivery is due in Week 10. Teams may contain two or three students.
+
+Project grading considers correctness (50%), documentation (20%), tests (20%), and presentation (10%). Students submit their project as a ZIP archive through the course learning management system.

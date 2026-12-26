@@ -1,0 +1,15 @@
+DEMO UNIVERSITY - CS201 DATA STRUCTURES
+This is synthetic teaching material for a LangChain classroom exercise. It is not an official policy of any university.
+
+Course code: CS201. Course title: Data Structures. Instructor: Dr. Salma Hassan. The class meets for one two-hour lecture every Monday and one two-hour laboratory every Wednesday.
+
+Prerequisites: Python programming basics, lists, functions, and introductory object-oriented programming. Topics: arrays, linked lists, stacks, queues, recursion, binary trees, binary search trees, graphs, and introductory algorithmic complexity.
+
+Office hours: Thursdays from 1:00 PM to 2:00 PM in Room B-204. Students may ask about assignments, course projects, and lab exercises during office hours.
+
+
+Course code: CS203. Course title: AI. Instructor: Dr. Lotfi Kareem. The class meets for one two-hour lecture every Sunday and one two-hour laboratory every Friday.
+
+Prerequisites: Python programming basics. Topics: Searching Algorithms, and ML.
+
+Office hours: Friday from 1:00 PM to 2:00 PM in Room B-207. Students may ask about assignments, course projects, and lab exercises during office hours.
